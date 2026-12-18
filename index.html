@@ -204,6 +204,16 @@ html.js #wall.is-live .poster { position: absolute; width: min(34vw, 420px); }
 #day { --c: var(--yellow); }
 .on-green { background: var(--green); color: var(--ink); }
 #friends { --c: var(--green); }
+.on-orange { background: var(--orange); color: var(--ink); }
+#place { --c: var(--orange); }
+#place .mos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 30px; }
+#place .mos figure { margin: 0; padding: 0; overflow: hidden; }
+#place .mos img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+#place .mos .wide { grid-column: 1 / -1; }
+#place .mos .wide img { aspect-ratio: 16 / 9; }
+#place .mos figcaption { position: absolute; left: 10px; bottom: 10px; width: fit-content; max-width: calc(100% - 20px); background: var(--cream); color: var(--ink); border: var(--line) solid var(--ink); border-radius: 14px; padding: 6px 10px; font-weight: 900; font-size: 19px; line-height: 1.05; }
+#place .mos figcaption span { display: block; font-weight: 400; font-size: 15px; margin-top: 3px; }
+@media (max-width: 819px) { #place .mos figcaption { font-size: 16px; padding: 4px 8px; left: 8px; bottom: 8px; } #place .mos figcaption span { display: none; } }
 #friends .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 30px; }
 #friends figure.polaroid { padding: 10px 10px 14px; }
 #friends figure.polaroid img { aspect-ratio: 4 / 5; }
@@ -258,6 +268,9 @@ html.js .pop.in, html.no-gsap .pop { visibility: visible; }
   #why .panels { grid-template-columns: repeat(2, 1fr); }
   #day .three, #eras .three { grid-template-columns: repeat(3, 1fr); }
   #friends .grid { grid-template-columns: repeat(3, 1fr); gap: 26px; }
+  #place .mos { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  #place .mos .wide { grid-column: span 2; }
+  #place .mos .wide img { aspect-ratio: auto; }
   #basics dl { grid-template-columns: 1fr 1fr; gap: 22px 32px; }
   #stick { display: none; }
   #toast { bottom: 32px; }
@@ -472,6 +485,22 @@ html.js .pop.in, html.no-gsap .pop { visibility: visible; }
       <figure class="polaroid stk pop" style="--r:-2deg"><img src="media/day-1.jpg" alt="The Pappi garden in the morning, tall palms, string lights, the dogs asleep on the grass." loading="lazy" width="1200" height="800"><figcaption>Slow start<span>Chai and coffee under the mango tree. Last night's stories, swapped.</span></figcaption></figure>
       <figure class="polaroid stk pop" style="--r:1.5deg"><img src="media/day-3.jpg" alt="The bartender laughing behind the Pappi bar while two guests lean on the counter." loading="lazy" width="1200" height="800"><figcaption>Sunset at the bar<span>9 Bar next door, the cliff, the whole hostel on the wall watching.</span></figcaption></figure>
       <figure class="polaroid stk pop" style="--r:-1deg"><img src="media/day-5.jpg" alt="Beer pong on the table at Pappi at night, in front of the graffiti wall." loading="lazy" width="1200" height="800"><figcaption>Full house<span>Some nights the floor goes till late. Some nights everyone walks up to Hilltop.</span></figcaption></figure>
+    </div>
+  </div>
+  <svg class="drip" viewBox="0 0 1200 64" preserveAspectRatio="xMinYMin slice" aria-hidden="true"></svg>
+</section>
+
+<section id="place" class="band on-orange" aria-label="The place">
+  <div class="wrap">
+    <h2>Every wall is painted.</h2>
+    <p class="lede">The gate, the bar, the lawn, the yard. This is where all of it happens.</p>
+    <div class="mos">
+      <figure class="stk pop wide" style="--r:-1deg"><img src="media/place-1.jpg" alt="The yellow PAPPI CHULO sign lit up over the gate at night, a guest underneath with his arms up." loading="lazy" width="1200" height="675"><figcaption>The gate at night<span>Follow the yellow sign.</span></figcaption></figure>
+      <figure class="stk pop" style="--r:1.2deg"><img src="media/place-2.jpg" alt="The gorilla astronaut painted on the wall, with two lamps for eyes." loading="lazy" width="720" height="900"><figcaption>The gorilla<span>His eyes are real lamps.</span></figcaption></figure>
+      <figure class="stk pop" style="--r:-1.5deg"><img src="media/place-3.jpg" alt="Two guests playing cricket barefoot on the lawn in the rain, under the camouflage net." loading="lazy" width="720" height="900"><figcaption>Cricket in the rain<span>Barefoot, on the lawn.</span></figcaption></figure>
+      <figure class="stk pop" style="--r:1deg"><img src="media/place-4.jpg" alt="A blue ping pong table in the yard under the camouflage net roof." loading="lazy" width="720" height="900"><figcaption>Ping pong<span>Under the camouflage net.</span></figcaption></figure>
+      <figure class="stk pop" style="--r:-1deg"><img src="media/place-5.jpg" alt="Two riders on a motorbike outside the Pappi Chulo gate, a street dog standing by." loading="lazy" width="720" height="900"><figcaption>The gate by day<span>Bikes in. The dogs on patrol.</span></figcaption></figure>
+      <figure class="stk pop wide" style="--r:1.2deg"><img src="media/place-6.jpg" alt="The open bar at Pappi with wooden stools and a painted counter, the graffiti wall behind." loading="lazy" width="1200" height="675"><figcaption>The bar<span>Painted counter, wooden stools.</span></figcaption></figure>
     </div>
   </div>
   <svg class="drip" viewBox="0 0 1200 64" preserveAspectRatio="xMinYMin slice" aria-hidden="true"></svg>
